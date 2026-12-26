@@ -1,0 +1,13 @@
+{
+  "name": "scam-rehearsal",
+  "version": "0.1.0",
+  "description": "Adaptive practice for spotting scams",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test",
+    "eval": "node --env-file-if-exists=.env scripts/eval.js"
+  }
+}
